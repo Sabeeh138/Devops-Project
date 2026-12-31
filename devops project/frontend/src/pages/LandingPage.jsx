@@ -4,6 +4,8 @@ import CarSlideshow from '../components/CarSlideshow.jsx'
 import { auth } from '../firebase.js'
 import { onAuthStateChanged } from 'firebase/auth'
 
+const BACKEND = import.meta.env.VITE_BACKEND_URL || 'http://localhost:8000'
+
 export default function LandingPage() {
   const [user, setUser] = useState(null)
 
@@ -66,7 +68,7 @@ export default function LandingPage() {
                 <span style={{ color: 'var(--foreground)' }}>3 seconds</span>. No paperwork. No guesswork.
               </p>
               <div style={{ marginTop: 40, display: 'flex', flexWrap: 'wrap', alignItems: 'center', gap: 16 }}>
-                <a href="http://localhost:8000/login/mastodon" className="btn-primary">
+                <a href={`${BACKEND}/login/mastodon`} className="btn-primary">
                   <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
                     <path d="M23.268 5.313c-.35-2.578-2.617-4.61-5.304-5.004C17.51.242 15.792 0 11.813 0h-.03c-3.98 0-4.835.242-5.288.309-2.723.4-4.99 2.426-5.304 5.004-.314 2.578-.34 5.405-.34 5.405s.026 2.827.34 5.405c.314 2.578 2.581 4.61 5.304 5.004.453.067 1.308.309 5.288.309h.03c3.98 0 5.697-.242 6.15-.309 2.687-.394 4.954-2.426 5.304-5.004.314-2.578.34-5.405.34-5.405s-.026-2.827-.34-5.405zm-4.337 9.537c0 .542-.44.982-.982.982H6.464c-.542 0-.982-.44-.982-.982V6.464c0-.542.44-.982.982-.982h11.485c.542 0 .982.44.982.982v8.386z"/>
                   </svg>

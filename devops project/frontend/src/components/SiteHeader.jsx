@@ -138,7 +138,7 @@ export default function SiteHeader() {
               <a href="#/signup" className="btn-header">Sign Up</a>
             </>
           )}
-          <a href="http://localhost:8000/login/mastodon" className="btn-header ember">
+          <a href={`${BACKEND}/login/mastodon`} className="btn-header ember">
             Run Check <span style={{ color: 'inherit' }}>→</span>
           </a>
         </div>

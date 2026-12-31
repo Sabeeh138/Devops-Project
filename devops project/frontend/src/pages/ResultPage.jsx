@@ -188,7 +188,7 @@ export default function ResultPage({ params }) {
             <div style={{ marginTop: 8, color: 'var(--muted-foreground)' }}>{isManual ? 'Manual Entry' : user.display_name}</div>
           </div>
           <div style={{ display: 'flex', gap: 12 }}>
-            <a href={isManual ? '#/manual' : 'http://localhost:8000/login/mastodon'} className="btn-secondary" style={{ padding: '8px 20px', fontSize: 11 }}>↻ Re-run</a>
+            <a href={isManual ? '#/manual' : `${BACKEND}/login/mastodon`} className="btn-secondary" style={{ padding: '8px 20px', fontSize: 11 }}>↻ Re-run</a>
             <button onClick={handleDownloadPDF} className="btn-primary" style={{ padding: '8px 20px', fontSize: 11 }}>Export PDF</button>
           </div>
         </div>
